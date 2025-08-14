@@ -1,0 +1,80 @@
+body{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+.atual{
+    background-color: rgb(255, 220, 173);
+}
+
+#sobre-nos{
+    font-family: 'Cinzel', serif;
+}
+
+#inicial-img img{
+    width: 40%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+header h1{
+    font-family: 'Cinzel', serif;
+    font-weight: 500;
+}
+
+#btns-header button{
+    font-family: 'Cinzel', serif;
+    width: 20%;
+    height: 100%;
+    border-radius: 5px;
+    border: 0.3px solid gray;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+header{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: fit-content;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #ffffff;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(226, 226, 226, 1) 50%, rgba(200, 200, 200, 1) 100%);
+    padding-bottom: 1%;
+    box-shadow: 1px 1px 1px gray;
+}
+
+#tela-inicial{
+    display: flex;
+    justify-self: center;
+    flex-direction: row;
+    position: absolute;
+    bottom: 10%;
+    width: 95%;
+    height: 60%;
+}
+
+#inicial-img{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    font-size: 120%;
+    background-color: bisque;
+    padding: 2%;
+}
+
+#sobre-nos-txt{
+    background-color: rgb(255, 249, 241);
+    padding: 4%;
+    border-radius: 7px;
+}
